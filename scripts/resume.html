@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pradheep C — Résumé</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 10mm 13mm;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      body {
+        font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        color: #1b2130;
+        font-size: 9.2pt;
+        line-height: 1.38;
+        background: #ffffff;
+      }
+
+      a {
+        color: #1f3f9e;
+        text-decoration: none;
+      }
+
+      .page {
+        width: 100%;
+        max-width: 184mm;
+        margin: 0 auto;
+      }
+
+      /* ---------- header ---------- */
+      header {
+        border-bottom: 2px solid #1f3f9e;
+        padding-bottom: 6px;
+        margin-bottom: 9px;
+      }
+
+      h1 {
+        font-size: 22pt;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+        line-height: 1.05;
+        color: #0d1428;
+      }
+
+      .role {
+        margin-top: 2px;
+        font-size: 10.4pt;
+        font-weight: 600;
+        color: #1f3f9e;
+      }
+
+      .contact {
+        margin-top: 4px;
+        font-size: 8.6pt;
+        color: #3a4358;
+      }
+
+      .contact span + span::before {
+        content: "  ·  ";
+        color: #8a94aa;
+      }
+
+      /* ---------- sections ---------- */
+      section {
+        margin-top: 8px;
+      }
+
+      h2 {
+        font-size: 8.4pt;
+        font-weight: 700;
+        letter-spacing: 1.6px;
+        text-transform: uppercase;
+        color: #1f3f9e;
+        border-bottom: 1px solid #d5dbea;
+        padding-bottom: 2px;
+        margin-bottom: 4px;
+      }
+
+      p {
+        color: #2a3347;
+      }
+
+      .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+      }
+
+      .item + .item {
+        margin-top: 4px;
+      }
+
+      .title {
+        font-weight: 700;
+        color: #0d1428;
+      }
+
+      .meta {
+        color: #4a556e;
+        font-size: 8.9pt;
+      }
+
+      .period {
+        white-space: nowrap;
+        color: #4a556e;
+        font-size: 8.6pt;
+        font-weight: 600;
+      }
+
+      .badge {
+        display: inline-block;
+        margin-left: 5px;
+        font-size: 7.4pt;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        color: #1f3f9e;
+        border: 1px solid #b8c4e6;
+        border-radius: 3px;
+        padding: 0 4px;
+        line-height: 1.35;
+        vertical-align: 1px;
+      }
+
+      .desc {
+        color: #2a3347;
+        margin-top: 1px;
+      }
+
+      .skill-line {
+        display: flex;
+        gap: 6px;
+      }
+
+      .skill-line + .skill-line {
+        margin-top: 2px;
+      }
+
+      .skill-line strong {
+        min-width: 148px;
+        color: #0d1428;
+        font-weight: 700;
+      }
+
+      .chips {
+        color: #2a3347;
+      }
+
+      footer {
+        margin-top: 10px;
+        padding-top: 4px;
+        border-top: 1px solid #d5dbea;
+        font-size: 7.6pt;
+        color: #6a748c;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <h1>Pradheep C</h1>
+        <p class="role">Software Engineer · AI Builder</p>
+        <p class="contact">
+          <span>Tamil Nadu, India</span>
+          <span><a href="mailto:pradheepc05@gmail.com">pradheepc05@gmail.com</a></span>
+          <span><a href="https://github.com/pradheepc05">github.com/pradheepc05</a></span>
+          <span><a href="https://linkedin.com/in/pradheepc05">linkedin.com/in/pradheepc05</a></span>
+        </p>
+      </header>
+
+      <section>
+        <h2>Profile</h2>
+        <p>
+          I build intelligent software applications that combine Artificial Intelligence, modern
+          web technologies, automation, and secure engineering to solve real-world problems. I am
+          an Integrated M.Sc. Software Engineering student at Annamalai University with interests
+          in Artificial Intelligence, full-stack development, intelligent automation, and software
+          architecture. Open to internships and technical collaboration.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="row">
+          <div>
+            <span class="title">Integrated M.Sc. Software Engineering</span>
+            <span class="meta"> — Annamalai University, Tamil Nadu, India</span>
+          </div>
+          <span class="period">2022–2027</span>
+        </div>
+        <p class="desc">
+          Academic focus: software development, full-stack application architecture, Artificial
+          Intelligence, database management, and software design and engineering practices.
+        </p>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+
+        <div class="item">
+          <div class="row">
+            <span class="title">Nila AI <span class="badge">In Development</span></span>
+            <span class="period">AI · LLMs · RAG · Voice AI · System Automation</span>
+          </div>
+          <p class="desc">
+            Personal AI companion and OS interface designed for natural conversations, contextual
+            memory, multimodal interaction, and permission-based system automation.
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <span class="title">7 Brothers Sea Foods</span>
+            <span class="period">React · TypeScript · Node.js · Express.js · PostgreSQL · Cloudinary</span>
+          </div>
+          <p class="desc">
+            Full-stack e-commerce and administration platform for a seafood business — product
+            catalogue, inventory management, online ordering workflow, and admin dashboard.
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <span class="title">AI Interview Practice</span>
+            <span class="period">Python · LangChain · OpenAI API · React</span>
+          </div>
+          <p class="desc">
+            AI-powered interview preparation platform with interactive technical questions,
+            response evaluation, and structured, personalised feedback.
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <span class="title">SmartMart</span>
+            <span class="period">Python · MySQL</span>
+          </div>
+          <p class="desc">
+            Supermarket billing and inventory management system with product management, invoice
+            generation, and stock tracking.
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <span class="title">Student Management System</span>
+            <span class="period">Python · MySQL</span>
+          </div>
+          <p class="desc">
+            Academic information management application for organising and managing student records.
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <span class="title">Library Management System</span>
+            <span class="period">Java · MySQL</span>
+          </div>
+          <p class="desc">
+            Library operations application for managing book records, library database operations,
+            and student and book information.
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <span class="title">Smart Queue System <span class="badge">Concept</span></span>
+            <span class="period">Python · React · WebSockets · Redis</span>
+          </div>
+          <p class="desc">
+            Intelligent queue management concept focused on waiting-time visibility, real-time
+            updates, and resource allocation in high-traffic environments.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skill-line"><strong>Programming Languages</strong><span>Python, JavaScript, TypeScript, Java, C, C++</span></div>
+        <div class="skill-line"><strong>Frontend Development</strong><span>HTML5, CSS3, React, Vite, Tailwind CSS, Framer Motion</span></div>
+        <div class="skill-line"><strong>Backend Development</strong><span>Node.js, Express.js, Flask, REST APIs, GraphQL</span></div>
+        <div class="skill-line"><strong>Databases</strong><span>PostgreSQL, MySQL, SQLite, MongoDB</span></div>
+        <div class="skill-line"><strong>Artificial Intelligence</strong><span>LLMs, RAG, AI Agents, Voice AI, Transformers, LLM Integration</span></div>
+        <div class="skill-line"><strong>Tools &amp; Platforms</strong><span>Git, GitHub, Visual Studio Code, Docker, Linux, Security Testing</span></div>
+      </section>
+
+      <section>
+        <h2>Work Experience</h2>
+        <div class="item">
+          <div class="row">
+            <span class="title">Loading &amp; Unloading <span class="meta">— Jeevan Ready Mix Concrete</span></span>
+            <span class="period">June 2021 – May 2025</span>
+          </div>
+          <p class="desc">Professional work experience involving loading and unloading operations.</p>
+        </div>
+        <div class="item">
+          <div class="row">
+            <span class="title">Packing Helper <span class="meta">— Salya Sea Foods</span></span>
+            <span class="period">June 2019 – May 2021</span>
+          </div>
+          <p class="desc">Professional work experience involving packing and operational support.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Currently Exploring</h2>
+        <p class="chips">
+          Generative AI · Agentic AI Workflows · AI Agents · Computer Vision · LLM Integration ·
+          Software Architecture · System Design · Cloud Deployment Architecture · Scalable Software
+          Development · Clean Code &amp; Engineering Practices
+        </p>
+      </section>
+
+      <footer>
+        Pradheep C · pradheepc05@gmail.com · github.com/pradheepc05 · linkedin.com/in/pradheepc05
+      </footer>
+    </div>
+  </body>
+</html>
